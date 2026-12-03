@@ -36,7 +36,7 @@ public class LoginStep {
         assertTrue("Sign in button is not displayed", LoginPage.isSignInButtonDisplayed());
     }
     @Then("the sign in button should be displayed")
-    public void the_sign_in_button_should_be_displayedb1() {
+    public void the_sign_in_button_should_be_displayedb2() {
         assertTrue("Sign in button is not displayed", LoginPage.isSignInButtonDisplayed());
     }
 }
